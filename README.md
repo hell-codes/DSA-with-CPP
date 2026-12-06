@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16&height=240&section=header&text=DSA%20with%20C%2B%2B&fontSize=66&fontColor=ffffff&fontAlignY=38&desc=Data%20Structures%20%26%20Algorithms%20%E2%80%94%20Implemented%20from%20Scratch&descAlignY=58&descSize=16&descColor=94A3B8&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:8B0000,100:EC1C24&height=250&section=header&text=DSA%20with%20C%2B%2B&fontSize=66&fontColor=FFD700&fontAlignY=38&desc=Data%20Structures%20%26%20Algorithms%20%E2%80%94%20Played%20the%20RCB%20Way&descAlignY=58&descSize=17&descColor=FFFFFF&animation=twinkling" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1800&color=60A5FA&center=true&vCenter=true&width=720&height=40&lines=Arrays+%C2%B7+Linked+List+%C2%B7+Stack+%C2%B7+Queue;Hashing+%C2%B7+Tree+%C2%B7+Graph;Searching+%C2%B7+Sorting;Learn+%E2%86%92+Implement+%E2%86%92+Master" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1800&color=FFD700&center=true&vCenter=true&width=720&height=40&lines=Arrays+%C2%B7+Linked+List+%C2%B7+Stack+%C2%B7+Queue;Hashing+%C2%B7+Tree+%C2%B7+Graph;Searching+%C2%B7+Sorting;Ee+Sala+Code+Namde+%F0%9F%8F%8F" />
 
 <br/>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA-Practice-60a5fa?style=for-the-badge&labelColor=04080f)
-![Topics](https://img.shields.io/badge/Topics-9-34d399?style=for-the-badge&labelColor=04080f)
-![Status](https://img.shields.io/badge/Status-Active-22C55E?style=for-the-badge&labelColor=04080f)
-![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge&labelColor=04080f)
+![C++](https://img.shields.io/badge/C++-D1171B?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=000000)
+![DSA](https://img.shields.io/badge/DSA-Practice-FFD700?style=for-the-badge&labelColor=000000)
+![Topics](https://img.shields.io/badge/Topics-9-EC1C24?style=for-the-badge&labelColor=000000)
+![Status](https://img.shields.io/badge/Status-Active-FFD700?style=for-the-badge&labelColor=000000)
+![License](https://img.shields.io/badge/License-MIT-D1171B?style=for-the-badge&labelColor=000000)
 
 <br/>
 
@@ -22,7 +22,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -42,7 +42,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -74,7 +74,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -100,7 +100,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -129,7 +129,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -198,7 +198,7 @@
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -233,7 +233,7 @@ Sorting\1.exe
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -251,7 +251,7 @@ Sorting\1.exe
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -267,11 +267,11 @@ Sorting\1.exe
 <br/>
 
 <a href="https://prabinyadav.dev">
-  <img src="https://img.shields.io/badge/Portfolio-prabinyadav.dev-60a5fa?style=for-the-badge&labelColor=04080f" />
+  <img src="https://img.shields.io/badge/Portfolio-prabinyadav.dev-EC1C24?style=for-the-badge&labelColor=000000" />
 </a>
 &nbsp;
 <a href="https://github.com/hell-codes">
-  <img src="https://img.shields.io/badge/GitHub-hell--codes-34d399?style=for-the-badge&logo=github&logoColor=white&labelColor=04080f" />
+  <img src="https://img.shields.io/badge/GitHub-hell--codes-FFD700?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
 </a>
 
 </div>
@@ -279,7 +279,7 @@ Sorting\1.exe
 <br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:EC1C24,50:FFD700,75:EC1C24,100:000000&height=4" />
 </div>
 
 <br/>
@@ -292,12 +292,12 @@ This repository is licensed under the **MIT License** — see the [LICENSE](./LI
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,16&height=160&section=footer&text=Keep%20Coding%2C%20Keep%20Growing&fontSize=22&fontColor=60a5fa&fontAlignY=55&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC1C24,55:8B0000,100:000000&height=170&section=footer&text=Ee%20Sala%20Code%20Namde&fontSize=24&fontColor=FFD700&fontAlignY=58&animation=twinkling" />
 
 ⭐ &nbsp;**Found this helpful? Leave a star — it keeps the motivation going!** &nbsp;⭐
 
 <br/>
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=hell-codes.DSA-with-CPP&left_color=04080f&right_color=60a5fa&left_text=Visitors)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=hell-codes.DSA-with-CPP&left_color=000000&right_color=EC1C24&left_text=Visitors)
 
 </div>
