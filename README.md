@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:8B0000,100:EC1C24&height=250&section=header&text=DSA%20with%20C%2B%2B&fontSize=66&fontColor=FFD700&fontAlignY=38&desc=Data%20Structures%20%26%20Algorithms%20%E2%80%94%20Played%20the%20RCB%20Way&descAlignY=58&descSize=17&descColor=FFFFFF&animation=twinkling" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1800&color=FFD700&center=true&vCenter=true&width=720&height=40&lines=Arrays+%C2%B7+Linked+List+%C2%B7+Stack+%C2%B7+Queue;Hashing+%C2%B7+Tree+%C2%B7+Graph;Searching+%C2%B7+Sorting;Ee+Sala+Code+Namde+%F0%9F%8F%8F" />
+<img src="assets/header.svg" width="100%" alt="DSA with C++ — Data Structures & Algorithms" />
 
 <br/>
 
@@ -64,6 +62,7 @@
 │   ├── 📂 Tree_1      →  Tree practice set 1
 │   └── 📂 Tree_2      →  Tree practice set 2
 │
+├── 📂 assets          →  README header & footer graphics
 ├── 📄 .gitignore
 ├── 📄 LICENSE
 └── 📄 README.md
@@ -292,12 +291,10 @@ This repository is licensed under the **MIT License** — see the [LICENSE](./LI
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC1C24,55:8B0000,100:000000&height=170&section=footer&text=Ee%20Sala%20Code%20Namde&fontSize=24&fontColor=FFD700&fontAlignY=58&animation=twinkling" />
-
-⭐ &nbsp;**Found this helpful? Leave a star — it keeps the motivation going!** &nbsp;⭐
+<img src="assets/footer.svg" width="100%" alt="Code. Debug. Repeat." />
 
 <br/>
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=hell-codes.DSA-with-CPP&left_color=000000&right_color=EC1C24&left_text=Visitors)
+⭐ &nbsp;**Found this helpful? Leave a star — it keeps the motivation going!** &nbsp;⭐
 
 </div>
